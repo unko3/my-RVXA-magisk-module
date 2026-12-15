@@ -1,5 +1,5 @@
-Music (arm64-v8a): 9.47.52  
-Music (arm-v7a): 9.47.52  
+Music (arm64-v8a): 9.35.54  
+Music (arm-v7a): 9.35.54  
 YouTube: 21.45.82  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
