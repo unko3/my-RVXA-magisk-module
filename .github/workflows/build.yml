@@ -1,5 +1,5 @@
 name: Build Modules
-on: push
+on: [push, workflow_dispatch]
 jobs:
   run:
     permissions: write-all
