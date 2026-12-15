@@ -1,6 +1,6 @@
-Music (arm64-v8a): 9.45.51  
-Music (arm-v7a): 9.45.51  
-YouTube: 21.45.90  
+Music (arm64-v8a): 9.47.52  
+Music (arm-v7a): 9.47.52  
+YouTube: 21.45.82  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music from Play Store  
